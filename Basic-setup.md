@@ -4,8 +4,11 @@ This needs more details, and will change as the project improves, but for now-
 this project uses the adafruit python dht library which can be installed on your pi as follows
 
 `sudo apt-get update`
+
 `sudo apt-get install build-essential python-dev python-openssl git`
+
 `git clone https://github.com/adafruit/Adafruit_Python_DHT.git && cd Adafruit_Python_DHT`
+
 `sudo python setup.py install`
 
 ### dependencies on the webserver
