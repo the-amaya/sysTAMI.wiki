@@ -7,4 +7,5 @@ Collect and record data from multiple locations using raspberry pi's and DHT22 s
 [Demo] (https://demo.darkmage.org/)
 
 See the setup page for information on installation
+
 See the roadmap page for information on planned features and improvements
