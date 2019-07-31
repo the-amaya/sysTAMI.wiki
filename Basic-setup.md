@@ -18,6 +18,6 @@ You will need RRD python libraries on your webserver, installation will depend o
 Copy the entire project to the root of your webserver (or sub-directory as desired)
 edit files looking specifically for the comments noting what needs edited per your specific installation.
 
-copy the files from the 'deploy' folder to your raspberry pi with the sensor attached
-edit the line in the 'location.txt' file to a meaningful identifier for where you are setting up the sensor
-setup a cron job to fire the sensor-push.py script every minute
+copy the files from the 'deploy' folder to your raspberry pi with the sensor attached.
+edit the line in the 'location.txt' file to a meaningful identifier for where you are setting up the sensor.
+setup a cron job to fire the sensor-push.py script every minute.
